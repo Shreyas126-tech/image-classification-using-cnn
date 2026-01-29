@@ -1,1 +1,1 @@
-# image-classification-using-cna
+# image-classification-using-cnn
